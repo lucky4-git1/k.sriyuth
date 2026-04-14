@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K. Sriyuth • Web Developer (Front-End)</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Custom CSS -->
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="spline-styles.css">
+
+</head>
+
+<body>
+  <!-- LOADER -->
+<div id="loader">
+  <h1 class="loader-logo">KS</h1>
+  <p>Loading Portfolio...</p>
+</div>
+
+<!-- PARTICLES BACKGROUND -->
+<div id="particles-js"></div>
+
+<!-- Scroll Progress -->
+<div id="progress"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand"><span>KS</span> Sriyuth</a>
+
+    <button class="navbar-toggler bg-danger" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="#hero" class="nav-link text-light">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link text-light">About</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link text-light">Skills</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link text-light">Projects</a></li>
+        <li class="nav-item"><a href="#timeline" class="nav-link text-light">Journey</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link text-light">Contact</a></li>
+        <li class="nav-item ms-3">
+  <button id="themeToggle" class="btn btn-sm btn-outline-light">
+    🌙
+  </button>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-inner">
+    <div class="robot-glow-fullscreen"></div>
+    <video id="hero-video" class="fullscreen-video" muted playsinline preload="auto">
+      <source src="images/robot.webm" type="video/webm">
+      <source src="images/robot.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <h1>K. Sriyuth</h1>
+
+      <p class="typing">
+        <span id="typed-text"></span>
+      </p>
+
+      <p class="hero-desc">
+        Front-End Developer passionate about building modern,
+        responsive and interactive web experiences using
+        HTML, CSS, JavaScript and Bootstrap.
+      </p>
+
+      <div class="hero-buttons mt-3">
+        <a href="#projects" class="btn btn-danger me-2">
+          View Projects
+        </a>
+        <a href="K_Sriyuth_Resume.pdf" target="_blank" class="btn btn-outline-light">
+           Download Resume
+        </a>
+      </div>
+
+      <p class="hero-meta mt-3">
+        📍 Hyderabad, India • 🎓 BCA,MCA.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- ABOUT -->
+<section id="about" class="container py-5 reveal">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="row align-items-center gx-lg-5 about-container">
+    
+    <div class="col-lg-5 text-center position-relative mb-4 mb-lg-0">
+      <div class="about-img-wrapper">
+        <div class="about-glow"></div>
+        <img src="images/profile.jpeg" class="img-fluid about-img" alt="K. Sriyuth Profile">
+      </div>
+    </div>
+
+    <div class="col-lg-7">
+      <div class="about-content-card">
+        <h3 class="about-subtitle">Hi, I'm <span class="highlight">K. Sriyuth</span></h3>
+        
+        <p class="about-text">
+          From Hyderabad who loves building modern web interfaces and interactive user experiences.
+        </p>
+
+        <p class="about-text">
+          I specialize in front-end development using <strong>HTML, CSS, JavaScript and Bootstrap</strong>. I enjoy recreating real-world platforms like Amazon, Blinkit, YouTube and Hyperpure to sharpen my UI engineering skills.
+        </p>
+
+        <p class="about-text">
+          Currently I'm focused on improving my JavaScript development and building more interactive web applications. My goal is to become a professional front-end developer and contribute to building fast, beautiful and user-friendly web products.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- TECH STACK -->
+<section id="tech-stack" class="container py-5 reveal text-center">
+  
+  <!-- Spline Robot (Above) -->
+  <div class="spline-wrapper">
+    <iframe src='https://my.spline.design/genkubgreetingrobot-uAKQWOq6pjWkdL6MMZJFthqQ/' 
+            frameborder='0' 
+            width='100%' 
+            height='100%'>
+    </iframe>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container pt-2 pb-5 reveal">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+
+    <!-- HTML -->
+    <div class="skill-card" data-skill="95">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:95"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">HTML5</h4>
+        <p class="skill-desc">Semantic markup & accessibility</p>
+      </div>
+    </div>
+
+    <!-- CSS -->
+    <div class="skill-card" data-skill="90">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:90"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">CSS3</h4>
+        <p class="skill-desc">Animations, Flexbox & Grid</p>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <div class="skill-card" data-skill="85">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:85"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">JavaScript</h4>
+        <p class="skill-desc">ES6+, DOM & async patterns</p>
+      </div>
+    </div>
+
+    <!-- Bootstrap -->
+    <div class="skill-card" data-skill="90">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:90"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">Bootstrap</h4>
+        <p class="skill-desc">Responsive grid & components</p>
+      </div>
+    </div>
+
+    <!-- Git -->
+    <div class="skill-card" data-skill="75">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:75"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">Git</h4>
+        <p class="skill-desc">Version control & branching</p>
+      </div>
+    </div>
+
+    <!-- UI/UX -->
+    <div class="skill-card" data-skill="80">
+      <div class="skill-card-inner">
+        <div class="skill-icon-wrap">
+          <svg class="skill-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent:80"/>
+          </svg>
+          <div class="skill-icon-center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="UI/UX">
+          </div>
+          <span class="skill-percent">0%</span>
+        </div>
+        <h4 class="skill-name">UI / UX</h4>
+        <p class="skill-desc">Design thinking & prototyping</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FEATURED PROJECT -->
+
+<section id="featured" class="container py-5 reveal">
+
+<h2 class="section-title">Featured Project</h2>
+<!-- hyperpure -->
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<div class="featured-carousel">
+  <div class="carousel-track">
+    <img src="images/hyperpure1.png" class="featured-carousel-img carousel-img active" >
+    <img src="images/hyperpurecheckout.png" class="featured-carousel-img carousel-img">
+    <img src="images/hyperpureorderplaced.png" class="featured-carousel-img carousel-img">
+
+
+  </div>
+  
+  <div class="carousel-overlay"></div>
+  
+  <button class="carousel-btn prev" aria-label="Previous image">❮</button>
+  <button class="carousel-btn next" aria-label="Next image">❯</button>
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<h3 class="featured-title">
+Hyperpure UI/UX Clone
+</h3>
+
+<p class="featured-desc">
+
+A complete UI recreation of the Hyperpure platform
+built using HTML, CSS, JavaScript and Bootstrap.
+
+The project includes responsive layouts, product
+sections, cart UI and checkout page design.
+
+It focuses on modern UI patterns and realistic
+e-commerce interface behavior.
+
+</p>
+
+<div class="featured-tech">
+
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Bootstrap</span>
+
+</div>
+
+<div class="featured-buttons mt-3">
+
+<a 
+href="https://lucky4-git1.github.io/Hyperpure/"
+target="_blank"
+class="btn btn-danger me-2">
+
+Live Demo
+
+</a>
+
+<a 
+href="https://github.com/lucky4-git1/Hyperpure"
+target="_blank"
+class="btn btn-outline-light">
+
+View Code
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+<!--  -->
+<!-- mutube  -->
+<div class="row mt-5 align-items-center">
+
+<div class="col-md-6">
+
+<div class="featured-carousel">
+  <div class="carousel-track">
+    <img src="images/mutube.png" class="featured-carousel-img carousel-img active">
+    <img src="images/mutubeupload.jpeg" class="featured-carousel-img carousel-img">
+    <img src="images/mutubeupload.jpeg" class="featured-carousel-img carousel-img">
+        <img src="images/mutubevid.jpeg" class="featured-carousel-img carousel-img">
+
+  </div>
+  
+  <div class="carousel-overlay"></div>
+  
+  <button class="carousel-btn prev" aria-label="Previous image">❮</button>
+  <button class="carousel-btn next" aria-label="Next image">❯</button>
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<h3 class="featured-title">
+MuTube Personal Media Player
+</h3>
+
+<p class="featured-desc">
+
+A personal media player web app called MuTube built with HTML, CSS and JavaScript.
+ It features a modern UI design with a dark theme, a responsive layout that works on all devices, and interactive controls for playing audio and video files.
+  Users can create playlists, shuffle songs, and view media information. The app focuses on providing a sleek and user-friendly experience for managing and enjoying personal media collections.
+   And persitant data storage using indexedDB to save user playlists and preferences.
+
+
+
+</p>
+
+<div class="featured-tech">
+
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Bootstrap</span>
+
+</div>
+
+<div class="featured-buttons mt-3">
+
+<a 
+href="https://lucky4-git1.github.io/MuTube-media-player-v1.0/"
+target="_blank"
+class="btn btn-danger me-2">
+
+Live Demo
+
+</a>
+
+<a 
+href="https://github.com/lucky4-git1/MuTube-media-player-v1.0/"
+target="_blank"
+class="btn btn-outline-light">
+
+View Code
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="container py-5 reveal">
+<h2 class="section-title">Projects</h2>
+
+<div class="project-filters text-center mb-4">
+
+<button class="filter-btn active" data-filter="all">All</button>
+
+<button class="filter-btn" data-filter="clone">
+UI Clones
+</button>
+
+<button class="filter-btn" data-filter="js">
+JavaScript Apps
+</button>
+
+<button class="filter-btn" data-filter="experiment">
+Experiments
+</button>
+
+</div>
+
+<div class="row g-4">
+
+<!-- Project 1 -->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="TSPSC Clone"
+data-images="images/tspsc landing pg.jpeg, images/tspschome.jpeg"
+data-desc="UI recreation of TSPSC website using Bootstrap. Focus on responsive design and modern aesthetics.Click on Website to view main page."
+data-tech="HTML, CSS, Bootstrap"
+data-live="https://lucky4-git1.github.io/Tspsc-UI-clone-/"
+data-github="https://github.com/lucky4-git1/Tspsc-UI-clone-.git"
+>
+
+
+<img src=" images/tspschome.jpeg">
+
+<div class="project-overlay">
+<h5>TSPSC Clone</h5>
+<p>Bootstrap UI Recreation</p>
+
+<div class="project-links">
+<a href="https://lucky4-git1.github.io/Tspsc-UI-clone-/" target="_blank" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+<button class="btn btn-outline-light btn-sm read-more">
+Read Details
+</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="Blinkit Clone"
+data-images="images/blinkit1.jpeg,images/blinkit3.jpeg,images/blinkit2.jpeg"
+data-desc="UI recreation of Blinkit website using Bootstrap. Focus on responsive design and modern aesthetics.Click on Website to view main page."
+data-tech="HTML, CSS, Bootstrap, JavaScript"
+data-live=" https://lucky4-git1.github.io/Blinkit-UI-clone/"
+data-github="https://github.com/lucky4-git1/Blinkit-UI-clone.git"
+>
+
+<img src="images/blinkit1.jpeg">
+ 
+<div class="project-overlay">
+<h5>Blinkit</h5>
+<p>UI clone of Blinkit homepage.</p>
+
+<div class="project-links">
+<a href=" https://lucky4-git1.github.io/Blinkit-UI-clone/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="Amazon UI Clone"
+data-image="images\Screenshot_6-2-2026_222837_lucky4-git1.github.io.jpeg"
+data-desc="UI recreation of Amazon website UI clone using pure html and css."
+data-tech="HTML, CSS, "
+data-live=" https://lucky4-git1.github.io/amazon-ui-clone/"
+data-github="https://github.com/lucky4-git1/amazon-ui-clone.git"
+>
+
+<img src="images/amazon2.jpeg">
+
+<div class="project-overlay">
+<h5>Amazon UI Clone</h5>
+<p>Homepage UI Clone</p>
+
+<div class="project-links">
+<a href="https://lucky4-git1.github.io/amazon-ui-clone/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Project 4 -->
+<!-- <div class="col-md-4">
+<div class="project-card"
+data-title="Hyperpure complete UI/UX Clone"
+data-image="images\hyperpure2.jpeg"
+data-desc="UI/UX recreation of Hyperpure website UI clone using pure html, css and javascript. fully responsive and interactive clone with modern design and animations. with dynamic product page and cart functionality. and a payment page UI clone.basicall a complete clone of the original website with all the features and functionalities."
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/Hyperpure/"
+data-github="#"
+>
+
+<img src="images/hyperpure1.jpeg">
+
+<div class="project-overlay">
+<h5>Hyperpure UI/UX Clone</h5>
+<p>Complete UI/UX Clone of Hyperpure Website</p>
+<div class="project-links">
+<a href=" https://lucky4-git1.github.io/Hyperpure/" class="btn btn-danger btn-sm">Live</a>
+<a href="#" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div> -->
+
+
+<!-- Project 4 -->
+<div class="col-md-4 project-item" data-category="experiment">
+<div class="project-card"
+data-title="Top-Indian-Cricketers-list"
+data-images="images/cricket.jpeg,images/cricketcv.jpeg"
+data-desc=" A modern cards list of famous Indian Cricketers with changing gradient background and live wiki page link, and a about me page"
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/my-top-Indian-Cricketers-list/"
+data-github="#"
+>
+
+<img src="images/cricket.jpeg">
+
+<div class="project-overlay">
+<h5>TOP INDIAN CRICKETERS</h5>
+<p>Interactive cards with live Wikipedia links.</p>
+<div class="project-links">
+<a href=" https://lucky4-git1.github.io/my-top-Indian-Cricketers-list/" class="btn btn-danger btn-sm">Live</a>
+<a href="#" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Project 5 -->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="Hyperpure complete UI/UX Clone"
+data-images="images/hyperpure1.png,images/hyperpurecheckout.png,images/hyperpureorderplaced.png"
+data-desc="UI/UX recreation of Hyperpure website UI clone using pure html, css and javascript. fully responsive and interactive clone with modern design and animations. with dynamic product page and cart functionality. and a payment page UI clone.basicall a complete clone of the original website with all the features and functionalities."
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/Hyperpure/"
+data-github="https://github.com/lucky4-git1/Hyperpure.git"
+>
+
+<img src="images/hyperpure1.png">
+
+<div class="project-overlay">
+<h5>Hyperpure UI/UX Clone</h5>
+<p>Complete UI/UX Clone of Hyperpure Website</p>
+<div class="project-links">
+<a href=" https://lucky4-git1.github.io/Hyperpure/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Project 6-->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="YouTube UI/UX Clone"
+data-image="images\yt1 (1).png"
+data-desc="UI/UX recreation of YouTube home pageUI clone using pure html, css and javascript. fully responsive and interactive clone with modern design and animations. collapse sidebar and dynamic video page with video player and comments section. "
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/Youtube-UI-clone-/"
+data-github="https://github.com/lucky4-git1/Youtube-UI-clone-.git"
+>
+
+<img src="images/yt1 (2).png">
+
+<div class="project-overlay">
+<h5>YouTube UI/UX Clone</h5>
+<p>Complete UI/UX Clone of YouTube  Website home Page</p>
+<div class="project-links">
+<a href=" https://lucky4-git1.github.io/Youtube-UI-clone-/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Project 7-->
+<div class="col-md-4 project-item" data-category="clone">
+<div class="project-card"
+data-title="District UI/UX Clone"
+data-images="images/district (2).png,images/district3.jpeg,images/district4.jpeg"
+data-desc="UI/UX recreation of District home pageUI clone using pure html, css and javascript. fully responsive and interactive clone with modern design and animations.  "
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/District-UI-clone/"
+data-github="https://github.com/lucky4-git1/District-UI-clone.git"
+>
+
+<img src="images/district (1).png">
+
+<div class="project-overlay">
+<h5>District UI/UX Clone</h5>
+<p>Complete UI/UX Clone of District  Website home Page</p>
+<div class="project-links">
+<a href="https://lucky4-git1.github.io/District-UI-clone/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+<!--  -->
+
+<!-- Project 8-->
+<div class="col-md-4 project-item" data-category="js">
+<div class="project-card"
+data-title="MuTube personal media player"
+data-images="images/mutubemodal.jpg,images/mutubevid.jpeg,images/mutubeplaylist.jpeg,images/mutubeupload.jpeg"
+data-desc=" A personal media player web app called MuTube built with HTML, CSS and JavaScript. It features a modern UI design with a dark theme, a responsive layout that works on all devices, and interactive controls for playing audio and video files. Users can create playlists, shuffle songs, and view media information. The app focuses on providing a sleek and user-friendly experience for managing and enjoying personal media collections. And persitant data storage using indexedDB to save user playlists and preferences."
+data-tech="HTML, CSS, JavaScript, bootstrap "
+data-live="https://lucky4-git1.github.io/MuTube-media-player-v1.0/"
+data-github="https://github.com/lucky4-git1/MuTube-media-player-v1.0.git"
+>
+
+<img src="images/mutube.png">
+
+<div class="project-overlay">
+<h5>MuTube personal media player</h5>
+<p>A personal media player web app called MuTube</p>
+<div class="project-links">
+<a href="https://lucky4-git1.github.io/MuTube-media-player-v1.0/" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+<!--  -->
+
+<!-- Project 9-->
+<div class="col-md-4 project-item" data-category="experiment">
+<div class="project-card"
+data-title="Atherone 3D scrollytelling web-app made with spline "
+data-images="images/atherone1.jpeg,images/atherone2.jpeg,images/atherone3.jpeg"
+data-desc=" web product design and development project. A 3D scrollytelling web-app made with Spline, showcasing a fictional space exploration company called Atherone. The app features interactive 3D models, smooth scrolling animations, and a modern design aesthetic. It serves as a portfolio piece demonstrating skills in 3D web development, user experience design, and creative storytelling through web technologies."
+data-tech="Html, react, gsap, spline ,typescript, tailwindcss"
+data-live="https://atherone-scrolly-app.netlify.app/"
+data-github="https://github.com/lucky4-git1/atherone.git"
+>
+
+<img src="images/atherone1.jpeg">
+
+<div class="project-overlay">
+<h5>atherone 3D scrollytelling web-app made with spline </h5>
+<p>web product design and development project</p>
+<div class="project-links">
+<a href="https://atherone-scrolly-app.netlify.app" class="btn btn-danger btn-sm">Live</a>
+<a href="https://github.com/lucky4-git1" class="btn btn-outline-light btn-sm">GitHub</a>
+</div>
+</div>
+
+</div>
+</div>
+<!--  -->
+
+
+<!-- add project till here -->
+</div>
+</section>
+
+<!-- GITHUB -->
+
+<section id="github" class="container py-5 reveal">
+
+<h2 class="section-title">GitHub Activity</h2>
+
+<div class="row text-center g-4">
+
+<div class="col-md-6">
+<div class="github-card">
+<img 
+id="github-stats-img"
+src="https://github-readme-stats-eight-theta.vercel.app/api?username=lucky4-git1&show_icons=true&theme=dark&bg_color=00000000&hide_border=true"
+class="img-fluid">
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="github-card">
+<img
+id="github-langs-img"
+src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=lucky4-git1&layout=compact&theme=dark&bg_color=00000000&hide_border=true"
+class="img-fluid">
+</div>
+</div>
+
+</div>
+
+<div class="text-center mt-4">
+
+<a 
+href="https://github.com/lucky4-git1"
+target="_blank"
+class="btn btn-danger">
+Visit My GitHub
+</a>
+
+</div>
+
+</section>
+
+
+
+
+<!-- TIMELINE -->
+<section id="timeline" class="container py-5 reveal">
+  <h2 class="section-title">My Journey</h2>
+
+  <div class="premium-timeline">
+    
+    <div class="timeline-item-premium">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass-card">
+        <div class="year">The Spark</div>
+        <h5>Discovering Technology</h5>
+        <p>It all began during my Intermediate studies. While surrounded by traditional subjects, it was the limitless potential of computers that truly captured my imagination. What started out as simple curiosity evolved quickly into a deep, driving love for technology and software ecosystems.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item-premium">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass-card">
+        <div class="year">Foundation</div>
+        <h5>Building the Skillset (BCA)</h5>
+        <p>To turn this profound passion into a tangible career, I enrolled in my Bachelor of Computer Applications program. Here I fully immersed myself in front-end development—mastering HTML, CSS, modern JavaScript, and turning design ideas into fluid code.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item-premium">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass-card">
+        <div class="year">Present</div>
+        <h5>Mastering the Craft (MCA)</h5>
+        <p>Currently pursuing my Master of Computer Applications to elevate my expertise to the next tier. I am laser-focused on advanced web architectures, pushing the boundaries of interactive glassmorphic UI, and preparing to build high-end tech products.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container py-5 reveal">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<p class="text-center contact-sub">
+Interested in collaborating or discussing opportunities?
+Feel free to reach out.
+</p>
+
+<div class="row text-center mt-4">
+
+  <div class="col-md-4">
+    <a href="https://github.com/lucky4-git1" target="_blank" class="contact-card d-block">
+      <i class="bi bi-github"></i>
+      <h5>GitHub</h5>
+      <strong>github.com/lucky4-git1</strong>
+    </a>
+  </div>
+
+  <div class="col-md-4">
+    <a href="#" target="_blank" class="contact-card d-block">
+      <i class="bi bi-linkedin"></i>
+      <h5>LinkedIn</h5>
+      <strong>linkedin.com/in/lucky4-git1</strong>
+    </a>
+  </div>
+
+  <div class="col-md-4">
+    <a href="mailto:sriyuthk122@gmail.com" class="contact-card d-block">
+      <i class="bi bi-envelope"></i>
+      <h5>Email</h5>
+      <strong>sriyuthk122@gmail.com</strong>
+    </a>
+  </div>
+
+  <div class="col-md-4">
+    <a href="https://wa.me/916309524564" target="_blank" class="contact-card contact-card-whatsapp d-block">
+      <i class="bi bi-whatsapp"></i>
+      <h5>WhatsApp</h5>
+      <strong>Chat with me</strong>
+    </a>
+  </div>
+
+</div>
+
+
+<!-- contactbtns end -->
+<div class="text-center mt-4">
+
+<a 
+href="K_Sriyuth_Resume.pdf"
+target="_blank"
+class="btn btn-danger me-2">
+
+Download Resume
+
+</a>
+
+<a 
+href="#hero"
+class="btn btn-outline-light">
+
+Back to Top
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+  © 2025 K. Sriyuth — All Rights Reserved
+</footer>
+
+<!-- PROJECT MODAL -->
+<div id="projectModal" class="project-modal">
+
+<div class="modal-box">
+
+<span id="closeModal">&times;</span>
+
+<div class="modal-media">
+  <button class="slider-btn prev">&#10094;</button>
+  <img id="modalImg">
+  <button class="slider-btn next">&#10095;</button>
+</div>
+<div class="modal-content">
+<h3 id="modalTitle"></h3>
+<p id="modalDesc"></p>
+
+<p><b>Tech Stack:</b> <span id="modalTech"></span></p>
+
+<div class="modal-actions">
+<a id="modalLive" target="_blank" class="btn btn-danger">Live</a>
+<a id="modalGit" target="_blank" class="btn btn-outline-light">GitHub</a>
+</div>
+
+</div>
+</div>
+</div>
+<!-- PARTICLES JS -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<!-- SCRIPTS -->
+<script src="script.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
